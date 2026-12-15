@@ -43,3 +43,4 @@ Put your own items in `ox_inventory/data/custom_items.lua` (ox_inventory format)
 
 ## License
 All rights reserved. Copyright PhatDaddy Development. Free to use with pdd_inventory on your own server; no redistribution or resale.
+
